@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Internal CSS</title>
+    <style>
+    body{
+            background-color:lightblue;
+font-size:30px}
+
+        
+h1{ background-color:lightgreen;
+color: purple;}
+p{background-color: orange;
+
+    </style>
+</head>
+<body>
+    <h1>Internal CSS</h1>
+<p>"Discussions regarding arrangements for public appearances of leaders are normal practice ahead of any VVIP visit. In this regard, the Indian side communicated its standard practice for such visits," MEA sources told HT.
+
+This clarification from the Ministry of External Affairs comes after US ambassador to India Sergio Gor alleged that India had "specifically requested" that no questions be taken from media during a bilateral meeting between Prime Minister Narendra Modi and US President Donald Trump.
+
+PM Modi met with President Trump on the sidelines of the G7 Summit in France.
+
+During this, the two leaders held a joint press conference, during which Gor stated that the Indian government had stated that no questions will be taken from the media.</p>
+
+</body>
+</html>
+	
